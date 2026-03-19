@@ -1,0 +1,21 @@
+model,query_movie,title,imdb_score,tmdb_popularity,score
+Popular,-,Pawankhind,9.9,3.812,0.7007953209102323
+Popular,-,All the Old Knives,6.1,1437.906,0.6977272727272726
+Popular,-,Tari Sathe,9.4,0.821,0.6603985611855475
+Popular,-,Jai Bhim,9.3,6.051,0.6535351858158358
+Popular,-,Pazhagiya Naatkal,9.3,3.87,0.6530801491131547
+Popular,-,Soorarai Pottru,9.2,4.146,0.6451831873953997
+Popular,-,Strictly for the Streets: Vol 1.,9.2,3.87,0.6451256036586093
+Popular,-,Tom and Jerry,9.2,3.87,0.6451256036586093
+Popular,-,King B.'s Roost 1-2,9.2,3.87,0.6451256036586093
+Popular,-,Alexander Babu: Alex in Wonderland,9.2,1.905,0.6447156324890685
+Content Based,The General,Love Takes Flight,6.5,-,-
+Content Based,The General,She Had to Choose,6.3,-,-
+Content Based,The General,Molly and Me,6.8,-,-
+Content Based,The General,The Front Page,6.2,-,-
+Content Based,The General,The Stolen Jools,6.1,-,-
+Advanced,The General,"Steamboat Bill, Jr.",7.8,-,-
+Advanced,The General,It's a Wonderful Life,8.6,-,-
+Advanced,The General,Silence Patton,6.8,-,-
+Advanced,The General,Cattle Stampede,6.2,-,-
+Advanced,The General,Nancy Drew... Reporter,6.6,-,-
